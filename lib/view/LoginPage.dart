@@ -191,31 +191,35 @@ class _LoginPageState extends State<LoginPage> {
   Widget _buildUsernameField() {
     return TextFormField(
       controller: _usernameController,
-      style: const TextStyle(color: Colors.white, fontSize: 16),
+      // Teks input jadi hitam/abu gelap
+      style: const TextStyle(color: Colors.black87, fontSize: 16),
       decoration: InputDecoration(
         labelText: 'Username',
-        labelStyle: const TextStyle(color: Colors.white70),
-        prefixIcon: const Icon(Icons.person, color: Colors.white70),
+        // Label jadi abu-abu
+        labelStyle: const TextStyle(color: Colors.grey),
+        // Ikon jadi abu-abu gelap
+        prefixIcon: const Icon(Icons.person, color: Colors.grey),
         filled: true,
-        fillColor: Colors.white.withOpacity(0.1),
+        // Background PUTIH SOLID
+        fillColor: Colors.white,
         contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.white30),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: BorderSide.none,
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.white30),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: BorderSide.none,
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.white, width: 2),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(color: Colors.lightBlueAccent, width: 2),
         ),
         errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.red),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(color: Colors.red, width: 2),
         ),
-        errorStyle: const TextStyle(color: Colors.yellow),
+        errorStyle: const TextStyle(color: Colors.red),
       ),
       validator: (value) {
         if (value == null || value.isEmpty) {
@@ -230,38 +234,43 @@ class _LoginPageState extends State<LoginPage> {
     return TextFormField(
       controller: _passwordController,
       obscureText: _obscurePassword,
-      style: const TextStyle(color: Colors.white, fontSize: 16),
+      // Teks input jadi hitam/abu gelap
+      style: const TextStyle(color: Colors.black87, fontSize: 16),
       decoration: InputDecoration(
         labelText: 'Password',
-        labelStyle: const TextStyle(color: Colors.white70),
-        prefixIcon: const Icon(Icons.lock, color: Colors.white70),
+        // Label jadi abu-abu
+        labelStyle: const TextStyle(color: Colors.grey),
+        // Ikon jadi abu-abu gelap
+        prefixIcon: const Icon(Icons.lock, color: Colors.grey),
         suffixIcon: IconButton(
           icon: Icon(
             _obscurePassword ? Icons.visibility_off : Icons.visibility,
-            color: Colors.white70,
+            // Ikon mata jadi abu-abu gelap
+            color: Colors.grey,
           ),
           onPressed: () => setState(() => _obscurePassword = !_obscurePassword),
         ),
         filled: true,
-        fillColor: Colors.white.withOpacity(0.1),
+        // Background PUTIH SOLID
+        fillColor: Colors.white,
         contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.white30),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: BorderSide.none,
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.white30),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: BorderSide.none,
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.white, width: 2),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(color: Colors.lightBlueAccent, width: 2),
         ),
         errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: Colors.red),
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(color: Colors.red, width: 2),
         ),
-        errorStyle: const TextStyle(color: Colors.yellow),
+        errorStyle: const TextStyle(color: Colors.red),
       ),
       validator: (value) {
         if (value == null || value.isEmpty) {
@@ -347,3 +356,4 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 }
+
