@@ -181,15 +181,6 @@ class _SplashScreenState extends State<SplashScreen>
                         width: 1,
                       ),
                     ),
-                    child: const Text(
-                      'Dibuat oleh Fearda Agnessiya Putri Dardiri',
-                      style: TextStyle(
-                        fontSize: 14,
-                        color: Colors.white,
-                        fontWeight: FontWeight.w500,
-                        letterSpacing: 0.5,
-                      ),
-                    ),
                   ),
                   const SizedBox(height: 40),
                   // Loading Animation
