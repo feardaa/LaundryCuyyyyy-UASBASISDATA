@@ -204,7 +204,8 @@ class _RegisterPageState extends State<RegisterPage> {
                         _obscurePassword
                             ? Icons.visibility_off
                             : Icons.visibility,
-                        color: Colors.white70,
+                        // PERUBAHAN 1: Warna ikon mata jadi abu-abu
+                        color: Colors.grey[700],
                       ),
                       onPressed: () =>
                           setState(() => _obscurePassword = !_obscurePassword),
@@ -230,7 +231,8 @@ class _RegisterPageState extends State<RegisterPage> {
                         _obscureConfirmPassword
                             ? Icons.visibility_off
                             : Icons.visibility,
-                        color: Colors.white70,
+                        // PERUBAHAN 2: Warna ikon mata jadi abu-abu
+                        color: Colors.grey[700],
                       ),
                       onPressed: () => setState(() =>
                           _obscureConfirmPassword = !_obscureConfirmPassword),
@@ -308,31 +310,43 @@ class _RegisterPageState extends State<RegisterPage> {
       obscureText: obscureText,
       keyboardType: keyboardType,
       validator: validator,
-      style: const TextStyle(color: Colors.white),
+      // PERUBAHAN 3: Teks input jadi gelap
+      style: const TextStyle(color: Colors.black87),
       decoration: InputDecoration(
         labelText: label,
-        labelStyle: const TextStyle(color: Colors.white70),
-        prefixIcon: Icon(icon, color: Colors.white70),
+        // PERUBAHAN 4: Label jadi abu-abu
+        labelStyle: TextStyle(color: Colors.grey[700]),
+        // PERUBAHAN 5: Ikon prefix jadi abu-abu
+        prefixIcon: Icon(icon, color: Colors.grey[700]),
         suffixIcon: suffixIcon,
         filled: true,
-        fillColor: Colors.white.withOpacity(0.1),
+        // PERUBAHAN 6: Isian jadi PUTIH SOLID
+        fillColor: Colors.white,
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(12),
-          borderSide: const BorderSide(color: Colors.white30),
+          // PERUBAHAN (BENTUK): Disamakan dengan tombol
+          borderRadius: BorderRadius.circular(28),
+          // PERUBAHAN 7: Border dihilangkan
+          borderSide: BorderSide.none,
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(12),
-          borderSide: const BorderSide(color: Colors.white30),
+          // PERUBAHAN (BENTUK): Disamakan dengan tombol
+          borderRadius: BorderRadius.circular(28),
+          // PERUBAHAN 8: Border dihilangkan
+          borderSide: BorderSide.none,
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(12),
-          borderSide: const BorderSide(color: Colors.white, width: 2),
+          // PERUBAHAN (BENTUK): Disamakan dengan tombol
+          borderRadius: BorderRadius.circular(28),
+          // PERUBAHAN 9: Border focus jadi biru
+          borderSide: const BorderSide(color: Colors.lightBlueAccent, width: 2),
         ),
         errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(12),
+          // PERUBAHAN (BENTUK): Disamakan dengan tombol
+          borderRadius: BorderRadius.circular(28),
           borderSide: const BorderSide(color: Colors.red),
         ),
-        errorStyle: const TextStyle(color: Colors.yellow),
+        // PERUBAHAN 10: Error style jadi merah
+        errorStyle: const TextStyle(color: Colors.red),
       ),
     );
   }
